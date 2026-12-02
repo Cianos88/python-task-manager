@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+user.txt
+tasks.txt
+task_overview.txt
+user_overview.txt
